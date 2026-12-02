@@ -1,0 +1,20 @@
+# Kiểm mọi preset và tài nguyên bằng bộ kiểm của ứng dụng chính, và index.json khớp nội dung (T-16, AD-15).
+name: Check
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions: { contents: read }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with: { repository: dawviz/dawviz, path: .dawviz }
+      - uses: actions/setup-node@v7
+        with: { node-version: 26, cache: npm, cache-dependency-path: .dawviz/package-lock.json }
+      - run: npm ci
+        working-directory: .dawviz
+      - name: Mọi preset và tài nguyên hợp lệ, index.json khớp
+        run: node .dawviz/scripts/community/build-index.mjs --root . --out index.json --check
