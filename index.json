@@ -117,6 +117,138 @@
       "sha256": "4714fb69dd26f2cdf363dfd1ade782bf70cd02f7a1cb270f8cd5895365a8dc4b",
       "aspect": "1:1",
       "trust": "community"
+    },
+    {
+      "path": "assets/fonts/noto-sans-arabic/NotoSansArabic-Bold.ttf",
+      "kind": "font",
+      "name": "Noto Sans Arabic NotoSansArabic-Bold",
+      "author": "The Noto Project Authors (Google)",
+      "license": "OFL-1.1",
+      "credit": "Noto Sans Arabic © The Noto Project Authors, SIL Open Font License 1.1",
+      "bytes": 141852,
+      "sha256": "f4cb79f842a07d1bcf597879574358fb7010f73761396d1d0f2445dfedb4d2ca",
+      "trust": "community"
+    },
+    {
+      "path": "assets/fonts/noto-sans-arabic/NotoSansArabic-Regular.ttf",
+      "kind": "font",
+      "name": "Noto Sans Arabic NotoSansArabic-Regular",
+      "author": "The Noto Project Authors (Google)",
+      "license": "OFL-1.1",
+      "credit": "Noto Sans Arabic © The Noto Project Authors, SIL Open Font License 1.1",
+      "bytes": 142140,
+      "sha256": "bd86ca02f087d7f3c3788ba458fb6b73744c7639ed276b8d870dba6def6c40d0",
+      "trust": "community"
+    },
+    {
+      "path": "assets/fonts/noto-sans-devanagari/NotoSansDevanagari-Bold.ttf",
+      "kind": "font",
+      "name": "Noto Sans Devanagari NotoSansDevanagari-Bold",
+      "author": "The Noto Project Authors (Google)",
+      "license": "OFL-1.1",
+      "credit": "Noto Sans Devanagari © The Noto Project Authors, SIL Open Font License 1.1",
+      "bytes": 183412,
+      "sha256": "ff2f76a23aad41e0608c2d7dbc4bacd247ff3bec78f0ec2a8fb106b561636e58",
+      "trust": "community"
+    },
+    {
+      "path": "assets/fonts/noto-sans-devanagari/NotoSansDevanagari-Regular.ttf",
+      "kind": "font",
+      "name": "Noto Sans Devanagari NotoSansDevanagari-Regular",
+      "author": "The Noto Project Authors (Google)",
+      "license": "OFL-1.1",
+      "credit": "Noto Sans Devanagari © The Noto Project Authors, SIL Open Font License 1.1",
+      "bytes": 184228,
+      "sha256": "9c7d935139ea6a1e6ad9dbac4f6d27ece1e04bca8123c8888d00a0f9df4724cd",
+      "trust": "community"
+    },
+    {
+      "path": "assets/fonts/noto-sans-hebrew/NotoSansHebrew-Bold.ttf",
+      "kind": "font",
+      "name": "Noto Sans Hebrew NotoSansHebrew-Bold",
+      "author": "The Noto Project Authors (Google)",
+      "license": "OFL-1.1",
+      "credit": "Noto Sans Hebrew © The Noto Project Authors, SIL Open Font License 1.1",
+      "bytes": 16900,
+      "sha256": "dfdb3056de1f4542b888c77a1a8a750548a802e271479f56e52152423b64dde8",
+      "trust": "community"
+    },
+    {
+      "path": "assets/fonts/noto-sans-hebrew/NotoSansHebrew-Regular.ttf",
+      "kind": "font",
+      "name": "Noto Sans Hebrew NotoSansHebrew-Regular",
+      "author": "The Noto Project Authors (Google)",
+      "license": "OFL-1.1",
+      "credit": "Noto Sans Hebrew © The Noto Project Authors, SIL Open Font License 1.1",
+      "bytes": 16836,
+      "sha256": "04272f5600d0ec816d31d0df73b23aa8d3501ea359ebe820da31c11ffcf00853",
+      "trust": "community"
+    },
+    {
+      "path": "assets/fonts/noto-sans-jp/NotoSansJP-Regular.otf",
+      "kind": "font",
+      "name": "Noto Sans JP",
+      "author": "Adobe; Google (The Noto Project Authors)",
+      "license": "OFL-1.1",
+      "credit": "Noto Sans JP © Adobe, Google, SIL Open Font License 1.1",
+      "bytes": 4533028,
+      "sha256": "dff723ba59d57d136764a04b9b2d03205544f7cd785a711442d6d2d085ac5073",
+      "trust": "community"
+    },
+    {
+      "path": "assets/fonts/noto-sans-kr/NotoSansKR-Regular.otf",
+      "kind": "font",
+      "name": "Noto Sans KR",
+      "author": "Adobe; Google (The Noto Project Authors)",
+      "license": "OFL-1.1",
+      "credit": "Noto Sans KR © Adobe, Google, SIL Open Font License 1.1",
+      "bytes": 4644748,
+      "sha256": "69975a0ac8472717870aefeab0a4d52739308d90856b9955313b2ad5e0148d68",
+      "trust": "community"
+    },
+    {
+      "path": "assets/fonts/noto-sans-sc/NotoSansSC-Regular.otf",
+      "kind": "font",
+      "name": "Noto Sans SC",
+      "author": "Adobe; Google (The Noto Project Authors)",
+      "license": "OFL-1.1",
+      "credit": "Noto Sans SC © Adobe, Google, SIL Open Font License 1.1",
+      "bytes": 8331336,
+      "sha256": "faa6c9df652116dde789d351359f3d7e5d2285a2b2a1f04a2d7244df706d5ea9",
+      "trust": "community"
+    },
+    {
+      "path": "assets/fonts/noto-sans-tc/NotoSansTC-Regular.otf",
+      "kind": "font",
+      "name": "Noto Sans TC",
+      "author": "Adobe; Google (The Noto Project Authors)",
+      "license": "OFL-1.1",
+      "credit": "Noto Sans TC © Adobe, Google, SIL Open Font License 1.1",
+      "bytes": 5683368,
+      "sha256": "5bab0cb3c1cf89dde07c4a95a4054b195afbcfe784d69d75c340780712237537",
+      "trust": "community"
+    },
+    {
+      "path": "assets/fonts/noto-sans-thai/NotoSansThai-Bold.ttf",
+      "kind": "font",
+      "name": "Noto Sans Thai NotoSansThai-Bold",
+      "author": "The Noto Project Authors (Google)",
+      "license": "OFL-1.1",
+      "credit": "Noto Sans Thai © The Noto Project Authors, SIL Open Font License 1.1",
+      "bytes": 20600,
+      "sha256": "5227602d7f9108252cfb7d75d6f7b2a26bdb2fc2fa89a702f9063758fb2f86c7",
+      "trust": "community"
+    },
+    {
+      "path": "assets/fonts/noto-sans-thai/NotoSansThai-Regular.ttf",
+      "kind": "font",
+      "name": "Noto Sans Thai NotoSansThai-Regular",
+      "author": "The Noto Project Authors (Google)",
+      "license": "OFL-1.1",
+      "credit": "Noto Sans Thai © The Noto Project Authors, SIL Open Font License 1.1",
+      "bytes": 20960,
+      "sha256": "d4303fe9c63ebb72759ca8b6d2040c8ae81689f7d08d7b91c656154382b49313",
+      "trust": "community"
     }
   ]
 }

@@ -1,0 +1,8 @@
+{
+  "name": "Noto Sans Arabic",
+  "author": "The Noto Project Authors (Google)",
+  "license": "OFL-1.1",
+  "credit": "Noto Sans Arabic © The Noto Project Authors, SIL Open Font License 1.1",
+  "source": "https://github.com/notofonts/notofonts.github.io/tree/main/fonts/NotoSansArabic/unhinted/ttf (dự án gốc: https://github.com/notofonts/arabic)",
+  "description": "Phông cho chữ Ả Rập. Tệp gốc, không đổi định dạng, không cắt bớt; giữ tên phông gốc (Reserved Font Name theo OFL)."
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Noto Sans JP",
+  "author": "Adobe; Google (The Noto Project Authors)",
+  "license": "OFL-1.1",
+  "credit": "Noto Sans JP © Adobe, Google, SIL Open Font License 1.1",
+  "source": "https://github.com/notofonts/noto-cjk/blob/main/Sans/SubsetOTF/JP/NotoSansJP-Regular.otf",
+  "description": "Phông cho chữ Nhật (kana, kanji). Tệp gốc, không đổi định dạng, không cắt bớt; giữ tên phông gốc (Reserved Font Name theo OFL)."
+}
